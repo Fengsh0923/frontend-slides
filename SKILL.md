@@ -7,6 +7,24 @@ description: Create stunning, animation-rich HTML presentations from scratch or 
 
 Create zero-dependency, animation-rich HTML presentations that run entirely in the browser. This skill helps non-designers discover their preferred aesthetic through visual exploration ("show, don't tell"), then generates production-quality slide decks.
 
+## 🌍 Multi-Platform Compatibility
+
+**This skill works with any LLM platform!** No configuration needed.
+
+While originally designed for Claude Code, this skill is platform-agnostic and works identically with:
+- ✅ **Claude Code** (original platform)
+- ✅ **Openclaw** and other AI agent platforms
+- ✅ **Chinese LLM providers** (Bailian Qwen, Kimi, MiniMax)
+- ✅ **International providers** (OpenAI, Anthropic Claude)
+- ✅ **Any LLM** that can generate HTML/CSS/JavaScript
+
+The skill contains pure instructions that any capable LLM can follow. It works by:
+1. Guiding the LLM through presentation creation workflow
+2. Providing design principles and CSS patterns
+3. Generating complete, self-contained HTML presentations
+
+No API keys, no external dependencies, no configuration required. Just load the skill and start creating!
+
 ## Core Philosophy
 
 1. **Zero Dependencies** — Single HTML files with inline CSS/JS. No npm, no build tools.
